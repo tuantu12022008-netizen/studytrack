@@ -1,0 +1,975 @@
+{
+  "program": "Kỹ thuật phần mềm",
+  "programCode": "7480103",
+  "intake": 2025,
+  "totalCredits": 138,
+  "source": "Chương trình đào tạo ngành Kỹ thuật phần mềm, khóa tuyển 2025 (QĐ 2818/QĐ-KHTN ngày 19/09/2025, ĐH Khoa học tự nhiên, ĐHQG-HCM)",
+  "sourceUrl": "https://hcmus.edu.vn/wp-content/uploads/2026/04/CTDT-KTPM-2025.pdf",
+  "blocks": [
+    {
+      "name": "Đại cương",
+      "label": "Khối 1 – Giáo dục đại cương",
+      "credits": 56
+    },
+    {
+      "name": "Cơ sở ngành",
+      "label": "Khối 2 – Cơ sở ngành",
+      "credits": 38
+    },
+    {
+      "name": "Ngành/Chuyên ngành",
+      "label": "Khối 3 – Ngành/Chuyên ngành",
+      "credits": 34
+    },
+    {
+      "name": "Tốt nghiệp",
+      "label": "Khối 4 – Tốt nghiệp",
+      "credits": 10
+    }
+  ],
+  "groups": {
+    "g_soc": {
+      "maxCredits": 2,
+      "note": "Chọn 1 học phần (2 TC)"
+    },
+    "g_math": {
+      "maxCredits": 4,
+      "note": "Chọn 1 học phần (4 TC)"
+    },
+    "g_sci": {
+      "maxCredits": 6,
+      "note": "Chọn 6 TC trong nhóm Khoa học tự nhiên"
+    },
+    "g_env": {
+      "maxCredits": 2,
+      "note": "Chọn 1 học phần (2 TC)"
+    },
+    "gradC": {
+      "maxCredits": 4,
+      "note": "Chọn 1 học phần 4 TC (đi cùng Thực tập dự án tốt nghiệp)"
+    },
+    "core": {
+      "minCredits": 16,
+      "note": "Nhóm bắt buộc chọn ngành: tối thiểu 16 TC"
+    },
+    "elec": {
+      "minCredits": 8,
+      "note": "Nhóm tự chọn ngành: tối thiểu 8 TC"
+    },
+    "grad": {
+      "note": "Phương án tốt nghiệp: Khóa luận hoặc Thực tập TN (10 TC), hoặc Thực tập dự án (6 TC) + 1 môn 4 TC"
+    },
+    "supp": {
+      "note": "Điều kiện phụ, không tính vào 138 TC và GPA"
+    }
+  },
+  "notes": [
+    "Học kỳ khuyến nghị theo bảng kế hoạch giảng dạy (mục 8) của CTĐT. Khóa luận, Thực tập tốt nghiệp và Thực tập dự án được xếp ở HK8; CSC13114 và CSC13118 nằm trong bảng HK7 của CTĐT.",
+    "Danh sách tự chọn tự do (Phụ lục 1 của CTĐT) không nạp sẵn; sinh viên thêm thủ công trong ứng dụng.",
+    "CTĐT không công bố điều kiện tiên quyết nên prerequisites để trống."
+  ],
+  "courses": [
+    {
+      "courseCode": "CSC00004",
+      "courseName": "Nhập môn công nghệ thông tin",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 1,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00021",
+      "courseName": "Vi tích phân 1",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 1,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00045",
+      "courseName": "Toán rời rạc",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 1,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00004",
+      "courseName": "Pháp luật đại cương",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 2,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00022",
+      "courseName": "Vi tích phân 2",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 2,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00035",
+      "courseName": "Đại số tuyến tính",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 2,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00044",
+      "courseName": "Xác suất thống kê",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 3,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00050",
+      "courseName": "Toán học tổ hợp",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 3,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00101",
+      "courseName": "Triết học Mác – Lênin",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 4,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00102",
+      "courseName": "Kinh tế chính trị Mác – Lênin",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 5,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00103",
+      "courseName": "Chủ nghĩa xã hội khoa học",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 6,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00104",
+      "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 7,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00003",
+      "courseName": "Tư tưởng Hồ Chí Minh",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 8,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00005",
+      "courseName": "Kinh tế đại cương",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "g_soc",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00006",
+      "courseName": "Tâm lý đại cương",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "g_soc",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00007",
+      "courseName": "Phương pháp luận sáng tạo",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "g_soc",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00051",
+      "courseName": "Toán ứng dụng và thống kê",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "g_math",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00052",
+      "courseName": "Phương pháp tính",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "g_math",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "MTH00053",
+      "courseName": "Lý thuyết số",
+      "credits": 4,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "g_math",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CHE00001",
+      "courseName": "Hóa đại cương 1",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 2,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CHE00081",
+      "courseName": "Thực hành Hóa đại cương 1",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 2,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BIO00001",
+      "courseName": "Sinh đại cương 1",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 2,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BIO00081",
+      "courseName": "Thực tập Sinh đại cương 1",
+      "credits": 1,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 2,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "PHY00001",
+      "courseName": "Vật lý đại cương 1 (Cơ – Nhiệt)",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 2,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "PHY00081",
+      "courseName": "Thực hành Vật lý đại cương",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 2,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CHE00002",
+      "courseName": "Hóa đại cương 2",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 3,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CHE00082",
+      "courseName": "Thực hành Hóa đại cương 2",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 3,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BIO00002",
+      "courseName": "Sinh đại cương 2",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 3,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BIO00082",
+      "courseName": "Thực tập Sinh đại cương 2",
+      "credits": 1,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 3,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "PHY00002",
+      "courseName": "Vật lý đại cương 2 (Điện từ – Quang)",
+      "credits": 3,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 3,
+      "group": "g_sci",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "GEO00002",
+      "courseName": "Khoa học Trái đất",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 5,
+      "group": "g_env",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "ENV00001",
+      "courseName": "Môi trường đại cương",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 5,
+      "group": "g_env",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "ENV00003",
+      "courseName": "Con người và môi trường",
+      "credits": 2,
+      "knowledgeBlock": "Đại cương",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 5,
+      "group": "g_env",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10012",
+      "courseName": "Cơ sở lập trình",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 1,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10004",
+      "courseName": "Cấu trúc dữ liệu và giải thuật",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 2,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10003",
+      "courseName": "Phương pháp lập trình hướng đối tượng",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 3,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10008",
+      "courseName": "Mạng máy tính",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 3,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10014",
+      "courseName": "Tư duy tính toán",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 4,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10006",
+      "courseName": "Cơ sở dữ liệu",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 4,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10009",
+      "courseName": "Hệ thống máy tính",
+      "credits": 2,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 4,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10007",
+      "courseName": "Hệ điều hành",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 5,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13002",
+      "courseName": "Nhập môn công nghệ phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 5,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC14003",
+      "courseName": "Cơ sở trí tuệ nhân tạo",
+      "credits": 4,
+      "knowledgeBlock": "Cơ sở ngành",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 6,
+      "group": "",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13008",
+      "courseName": "Phát triển ứng dụng web",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 5,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13009",
+      "courseName": "Phát triển phần mềm cho thiết bị di động",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 5,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13005",
+      "courseName": "Phân tích và quản lý yêu cầu phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 6,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13010",
+      "courseName": "Thiết kế phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 6,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13003",
+      "courseName": "Kiểm thử phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13006",
+      "courseName": "Quản lý dự án phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13007",
+      "courseName": "Phát triển game",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13106",
+      "courseName": "Kiến trúc phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13112",
+      "courseName": "Thiết kế giao diện",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "core",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10121",
+      "courseName": "Kỹ năng mềm",
+      "credits": 3,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13102",
+      "courseName": "Lập trình ứng dụng Java",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 4,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10105",
+      "courseName": "Nhập môn tư duy thuật toán",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 5,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13001",
+      "courseName": "Lập trình Windows",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 5,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10102",
+      "courseName": "Kiến tập nghề nghiệp",
+      "credits": 2,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 6,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10103",
+      "courseName": "Khởi nghiệp",
+      "credits": 3,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 6,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10107",
+      "courseName": "Thực tập thực tế",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 6,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC11007",
+      "courseName": "Nhập môn DevOps",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 6,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC14005",
+      "courseName": "Nhập môn học máy",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 6,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13103",
+      "courseName": "Nhập môn hệ phân tán",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13107",
+      "courseName": "Mẫu thiết kế hướng đối tượng và ứng dụng",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC16106",
+      "courseName": "Nhập môn lập trình điều khiển thiết bị thông minh",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13101",
+      "courseName": "Các chủ đề nâng cao trong Công nghệ phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13117",
+      "courseName": "Phát triển game nâng cao",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC18106",
+      "courseName": "Mô hình ngôn ngữ lớn",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC16115",
+      "courseName": "Triển khai và vận hành hệ thống học máy",
+      "credits": 4,
+      "knowledgeBlock": "Ngành/Chuyên ngành",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "elec",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10251",
+      "courseName": "Khóa luận tốt nghiệp",
+      "credits": 10,
+      "knowledgeBlock": "Tốt nghiệp",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "grad",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10252",
+      "courseName": "Thực tập tốt nghiệp",
+      "credits": 10,
+      "knowledgeBlock": "Tốt nghiệp",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "grad",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC10204",
+      "courseName": "Thực tập dự án tốt nghiệp",
+      "credits": 6,
+      "knowledgeBlock": "Tốt nghiệp",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "grad",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13114",
+      "courseName": "Phát triển ứng dụng web nâng cao",
+      "credits": 4,
+      "knowledgeBlock": "Tốt nghiệp",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "gradC",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13115",
+      "courseName": "Các công nghệ mới trong phát triển phần mềm",
+      "credits": 4,
+      "knowledgeBlock": "Tốt nghiệp",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "gradC",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13116",
+      "courseName": "Đồ án Công nghệ phần mềm (Capstone)",
+      "credits": 4,
+      "knowledgeBlock": "Tốt nghiệp",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 8,
+      "group": "gradC",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "CSC13118",
+      "courseName": "Phát triển ứng dụng cho thiết bị di động nâng cao",
+      "credits": 4,
+      "knowledgeBlock": "Tốt nghiệp",
+      "courseType": "Tự chọn",
+      "recommendedTerm": 7,
+      "group": "gradC",
+      "isSupplementary": false,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "ADD00031",
+      "courseName": "Anh văn 1",
+      "credits": 3,
+      "knowledgeBlock": "Điều kiện phụ",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 1,
+      "group": "supp",
+      "isSupplementary": true,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00021",
+      "courseName": "Thể dục 1",
+      "credits": 2,
+      "knowledgeBlock": "Điều kiện phụ",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 1,
+      "group": "supp",
+      "isSupplementary": true,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "ADD00032",
+      "courseName": "Anh văn 2",
+      "credits": 3,
+      "knowledgeBlock": "Điều kiện phụ",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 2,
+      "group": "supp",
+      "isSupplementary": true,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00022",
+      "courseName": "Thể dục 2",
+      "credits": 2,
+      "knowledgeBlock": "Điều kiện phụ",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 2,
+      "group": "supp",
+      "isSupplementary": true,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "ADD00033",
+      "courseName": "Anh văn 3",
+      "credits": 3,
+      "knowledgeBlock": "Điều kiện phụ",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 3,
+      "group": "supp",
+      "isSupplementary": true,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "BAA00030",
+      "courseName": "Giáo dục quốc phòng – An ninh",
+      "credits": 4,
+      "knowledgeBlock": "Điều kiện phụ",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 3,
+      "group": "supp",
+      "isSupplementary": true,
+      "prerequisites": []
+    },
+    {
+      "courseCode": "ADD00034",
+      "courseName": "Anh văn 4",
+      "credits": 3,
+      "knowledgeBlock": "Điều kiện phụ",
+      "courseType": "Bắt buộc",
+      "recommendedTerm": 4,
+      "group": "supp",
+      "isSupplementary": true,
+      "prerequisites": []
+    }
+  ]
+}
